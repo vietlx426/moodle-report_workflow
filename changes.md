@@ -1,6 +1,11 @@
 # Change log for the Workflow report
 
 
+## Changes in 1.9
+
+* This version works with Moodle 5.2.
+
+
 ## Changes in 1.8
 
 * This version works with Moodle 5.1.
