@@ -26,13 +26,13 @@ jobs:
           - 5432:5432
 
       mariadb:
-        image: mariadb:10.11
+        image: mariadb:11.4
         env:
           MYSQL_USER: 'root'
           MYSQL_ALLOW_EMPTY_PASSWORD: "true"
         ports:
           - 3306:3306
-        options: --health-cmd="mysqladmin ping" --health-interval 10s --health-timeout 5s --health-retries 3
+        options: --health-cmd="healthcheck.sh --innodb_initialized" --health-interval 10s --health-timeout 5s --health-retries 3
 
     steps:
       - name: Checkout
