@@ -24,11 +24,12 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026031700;
-$plugin->requires  = 2021051700;
+$plugin->version   = 2026071500;
+$plugin->requires  = 2025100600; // Requires Moodle 5.1.0.
 $plugin->component = 'report_workflow';
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release   = 'v1.8 for Moodle 5.1+';
+$plugin->release   = 'v1.9 for Moodle 5.2+';
+$plugin->supported = [501, 502];
 
 $plugin->dependencies = [
     'block_workflow' => 2018081300,
